@@ -40,7 +40,7 @@
 <body>
 
   <h1>Privacy Policy for Retabtile</h1>
-  <p><strong>Effective Date:</strong> June 21, 2025</p>
+  <p><strong>Effective Date:</strong> June 21, 2025<br><strong>Last Updated:</strong> November 27, 2026</p>
 
   <p>Retabtile is a browser extension that allows users to rename their browser tabs for better organization and focus. Your privacy is important to us, and we want you to understand how we handle your information.</p>
 
@@ -53,6 +53,8 @@
     <li>We do <strong>not</strong> collect IP addresses or device information</li>
     <li>We do <strong>not</strong> track or monitor your usage</li>
     <li>We do <strong>not</strong> communicate with any external servers</li>
+    <li>We do <strong>not</strong> read, collect, or modify the content of the web pages you visit (only the tab's title)</li>
+    <li>We do <strong>not</strong> sell, share, or transfer any data to third parties</li>
   </ul>
   <p>All functionality is handled <strong>locally</strong> in your browser session.</p>
 
@@ -62,8 +64,9 @@
   <p>Retabtile uses the Chrome Extension <code>storage.session</code> API to store your custom tab titles <strong>temporarily</strong> during your current browser session. This data is:</p>
   <ul>
     <li>Stored locally on your machine</li>
-    <li>Automatically deleted when the tab or browser is closed</li>
-    <li>Not accessible by the extension after the session ends</li>
+    <li>Never synced to your Google account or sent anywhere</li>
+    <li>Deleted automatically when you close the tab, clear the title, or close the browser</li>
+    <li>Not accessible to websites you visit</li>
   </ul>
 
   <hr>
@@ -75,6 +78,7 @@
     <li><code>scripting</code>: To inject JavaScript to change the tab's title</li>
     <li><code>storage</code>: To temporarily store tab titles within the session</li>
   </ul>
+  <p>In addition, the extension includes a small content script that runs on <code>http</code> and <code>https</code> pages. Its only job is to re-apply the custom title you set for that tab after the page reloads or navigates. It does not read page content, forms, cookies, or any other data.</p>
   <p>These permissions are required solely for the functionality described above.</p>
 
   <hr>
